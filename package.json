@@ -1,0 +1,10 @@
+{
+  "name": "tallodden-bike-park",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm --parallel -r build",
+    "lint": "pnpm --parallel -r lint"
+  }
+}
